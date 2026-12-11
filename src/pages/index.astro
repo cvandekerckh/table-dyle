@@ -19,7 +19,7 @@ const reservationsOpen = reservationConfig.open;
       <p class="hero__label">Brasserie Belge · Wavre</p>
       <h1>La Table<br /><em>de la Dyle</em></h1>
       <p class="hero__tagline">Brasserie belge · Produits frais · Terrasse</p>
-      <a href={reservationsOpen ? "https://octotable.com/book/restaurant/1001980/booking/new" : "/reservation"} target={reservationsOpen ? "_blank" : undefined} rel={reservationsOpen ? "noopener noreferrer" : undefined} class="btn btn--outline">Réserver une table</a>
+      <a href={reservationsOpen ? reservationConfig.bookingUrl : "/reservation"} target={reservationsOpen ? "_blank" : undefined} rel={reservationsOpen ? "noopener noreferrer" : undefined} class="btn btn--outline">Réserver une table</a>
     </div>
     <div class="hero__scroll" aria-hidden="true">↓</div>
   </section>
@@ -197,7 +197,7 @@ const reservationsOpen = reservationConfig.open;
         Réservez votre table en quelques clics, directement en ligne.
         Nous avons hâte de vous accueillir.
       </p>
-      <a href={reservationsOpen ? "https://octotable.com/book/restaurant/1001980/booking/new" : "/reservation"} target={reservationsOpen ? "_blank" : undefined} rel={reservationsOpen ? "noopener noreferrer" : undefined} class="btn btn--outline">Réserver une table</a>
+      <a href={reservationsOpen ? reservationConfig.bookingUrl : "/reservation"} target={reservationsOpen ? "_blank" : undefined} rel={reservationsOpen ? "noopener noreferrer" : undefined} class="btn btn--outline">Réserver une table</a>
     </div>
   </section>
 

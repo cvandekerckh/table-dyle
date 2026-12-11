@@ -1,1 +1,4 @@
-{ "open": true }
+{
+  "open": true,
+  "bookingUrl": "https://book.quireserve.com/restaurant/1001980/booking/new"
+}
